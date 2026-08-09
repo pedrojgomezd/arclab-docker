@@ -101,7 +101,12 @@ body {
 .faq-panel {
   display: grid;
   grid-template-rows: 0fr;
-  transition: grid-template-rows 0.3s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .faq-panel {
+    transition: grid-template-rows 0.3s ease;
+  }
 }
 
 .faq-panel.is-open {
